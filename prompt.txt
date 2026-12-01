@@ -1,0 +1,25 @@
+Contexto: estou construindo listas de palavras para o Wordinario, um jogo de
+palavras (mecânica de deslocar letras no alfabeto). Preciso filtrar e
+classificar palavras a partir de duas planilhas que colei nesta pasta:
+
+- Uma planilha em português, uma em inglês
+- Cada planilha tem 7 abas, uma por comprimento de palavra: 3, 4, 5, 6, 7, 8,
+  9 e 10 letras
+- Vamos processar uma aba (um comprimento) por vez para não sobrecarregar
+
+O que preciso fazer:
+
+0. Escolher um dos idiomas (_en ou _pt).
+1. Ler a lista de palavras, uma aba por vez pra não sobrecarregar.
+2. Iterar itemns e para cada palavra, identificar a classe gramatical (POS tagging) — podendo
+   usar spaCy (en_core_web_sm / pt_core_news_sm) ou lib equivalente.
+3. Adicionar uma nova coluna com a classe gramatical dessa palavra.
+4. Adicionar uma nova coluna "score". Calcular um score de popularidade/reconhecibilidade por palavra (ex: via wordfreq, Zipf score, ou lib equivalente).
+6. Depois que tivermos filtrado palavras removendo:
+   - Verbos conjugados — manter só o infinitivo (ex: manter "correr", "comer";
+     descartar "correu", "comendo", "comerá")
+   - Plurais — manter só a forma singular (ex: manter "gato"; descartar
+     "gatos")
+
+Observações:
+1. Algumas palavras como "banco" podem ser consideradas verbo conjugado (ex.: Eu banco este jantar), mas também são consideradas Substantivos (ex.: Preciso ir ao banco sacar dinheiro), neste caso, temos que dar preferência para a classe substantivo e manter a palavra. Para este caso, imagino que tenhamos que salvar as duas possíveis classes desta palavra: verb, noun. Tenho quase certeza que este exemplo se aplica lingua inglesa (en), mas não consigo pensar num exemplo agora. 

@@ -1,0 +1,18 @@
+PYTHON := venv/bin/python
+
+# uso: make run LANG=en LEN=3
+# LANG = en | pt
+# LEN = 3 - 10
+run:
+	$(PYTHON) process_words.py $(LANG) $(LEN)
+
+# uso: make final LANG=pt
+final:
+	$(PYTHON) build_final_sheet.py $(LANG)
+
+install:
+	$(PYTHON) -m pip install -r requirements.txt
+
+download-models:
+	$(PYTHON) -m spacy download en_core_web_sm
+	$(PYTHON) -m spacy download pt_core_news_sm
