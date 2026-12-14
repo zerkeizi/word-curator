@@ -10,6 +10,17 @@ run:
 final:
 	$(PYTHON) build_final_sheet.py $(LANG)
 
+# uso: make define FILE=filtered/word_data_filtered_pt.xlsx
+FILE ?= filtered/word_data_filtered_pt.xlsx
+define:
+	$(PYTHON) define_words.py "$(FILE)"
+
+# uso: make top IN=output/word_data_filtered_pt_definitions.xlsx N=100
+IN ?= output/word_data_filtered_pt_definitions.xlsx
+N ?= 100
+top:
+	$(PYTHON) build_top_sheet.py "$(IN)" --top $(N)
+
 install:
 	$(PYTHON) -m pip install -r requirements.txt
 

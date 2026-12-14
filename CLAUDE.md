@@ -22,6 +22,14 @@ usado no momento — só rode com `pt`.
 - `output/` — CSVs gerados pelo script, um por idioma+comprimento. Arquivo
   de revisão intermediário — nada é filtrado/apagado de verdade ainda, é
   só a análise para você revisar antes de decidir o corte final.
+- `define_words.py` — preenche `definition` e `sentences` de uma planilha
+  filtrada (ex: `filtered/word_data_filtered_pt.xlsx`) com definições do
+  Wiktionary em português (dump do wiktextract em kaikki.org, baixado
+  automaticamente para `data/`, fora do git). Gera
+  `output/<nome>_definitions.xlsx` sem tocar na planilha original. Usa no
+  máximo 3 sentidos (substantivo primeiro), ignora "plural/feminino de X" e
+  tenta fallbacks (`ele,ela` → `ele`, coluna `variantes`, `-a` → `-o`);
+  quando usa um fallback, a definição começa com `[forma usada]`.
 - `Makefile` — atalhos de comando (equivalente ao `scripts` do
   `package.json`).
 - `venv/` — ambiente virtual local. Instalado via `venv/bin/pip`, não
@@ -33,6 +41,7 @@ usado no momento — só rode com `pt`.
 ```bash
 make run LANG=pt LEN=3      # roda a aba len_03 do português
 make run LANG=pt LEN=10     # roda a aba len_10
+make define FILE=filtered/word_data_filtered_pt.xlsx   # busca definições
 make install                 # reinstala requirements.txt no venv
 make download-models         # baixa os modelos spaCy (en_core_web_sm, pt_core_news_sm)
 ```
