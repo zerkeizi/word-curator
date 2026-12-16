@@ -24,13 +24,15 @@ substituindo.
 | 5 | 3 | final do nível 1, meio dos níveis 2 a 4 |
 | 6 | 4 | final do nível 2, meio dos níveis 3 e 4 |
 | 7 | 5 | final do nível 3, meio do nível 4 |
-| 8 | 6 | **sempre o final** (último estágio do nível 4) |
+| 8 | 6 | último estágio do nível 4 **por enquanto** |
 
 Consequência para o `success`: com 3 letras, pode falar em começo
-("Estamos só esquentando!"). Com 8 letras, pode falar em chegada ou vitória.
-Com 5 a 7 letras, a palavra pode ser o fim ou o meio da coleção, então o
-texto tem que funcionar nos dois casos. Se essa estrutura mudar, pergunte
-ao usuário antes de escrever `success` dependente de posição.
+("Estamos só esquentando!"). Da 5ª letra em diante, a palavra pode ser o
+fim ou o meio da coleção, então o texto tem que funcionar nos dois casos.
+**Isso vale também para 8 letras**: hoje é o último estágio, mas o jogo
+terá mais estágios no futuro (decisão do usuário, 2026-12-15). Nada de
+"zerou", "fim", "último episódio" ou "chegou ao topo" no `success`.
+Comemorar o acerto pode; anunciar o fim do jogo não.
 
 ## Colunas
 
@@ -87,6 +89,27 @@ Prefira um item forte a três medianos.
 **Success = significado da palavra + momento do jogo.** Referência:
 
 - `sol` (3 letras, sempre abre a coleção): Estamos só esquentando!
+
+**O success não precisa conter a palavra exata** (decisão do usuário,
+2026-12-15). Repetir a palavra ("Good job!" para `job`) é a saída mais
+fácil, não a regra. Ela pode aparecer de outras formas:
+
+- **outra classe gramatical ou derivada:** `arte` → Você é um verdadeiro
+  artista dos teclados.; `atenção` → Atento!; `relação` → Em um
+  relacionamento sério com vc...
+- **conjugada:** `fazer` → Fez bonito!; `chegar` → Chegou chegando!;
+  `partir` → Partiu?; `durante` → Durou nada! (trocadilho de som)
+- **só por referência**, sem a palavra: `tio` → É pavê ou pacome?;
+  `mel` → Bzzz bzzz!; `frio` → Brrrrrrrrrr; `cara` → Coroa!;
+  `ruim` → Chuchu; `futebol` → Gol!; `segundo` → Tique-taque!;
+  `eco` → ACERTOU, acertou, acertou...; `sul` → Barbaridade.
+- **resposta à palavra**, como numa conversa: `você` → Eu?; `que` → Quê?!;
+  `não` → Sim?; `difícil` → Não pra você.; `último` → Será o primeiro!;
+  `vice` → Aqui só tem campeão!
+
+Também vale reação em 1ª pessoa do jogo (`site` → Obrigado por acessar o
+meu.), emoji (`amor` → ❤️) e onomatopeia. Use as planilhas em pt
+(`output/top100/word_data_pt_top_100.xlsx`) como fonte de mais exemplos.
 
 **Evitar:** o formato do Wiktionary (`1. (subst.) ...`), frases de notícia
 ou estatística, sentidos vulgares, definições que só repetem a palavra.
