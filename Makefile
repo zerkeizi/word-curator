@@ -27,3 +27,11 @@ install:
 download-models:
 	$(PYTHON) -m spacy download en_core_web_sm
 	$(PYTHON) -m spacy download pt_core_news_sm
+
+# uso: make export            (pt e en)
+#      make export LANGS=pt
+#      make export START_ID=100
+LANGS ?= pt en
+START_ID ?= 1
+export:
+	$(PYTHON) export_json.py $(LANGS) --start-id $(START_ID)

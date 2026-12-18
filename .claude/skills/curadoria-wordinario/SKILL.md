@@ -111,6 +111,67 @@ Também vale reação em 1ª pessoa do jogo (`site` → Obrigado por acessar o
 meu.), emoji (`amor` → ❤️) e onomatopeia. Use as planilhas em pt
 (`output/top100/word_data_pt_top_100.xlsx`) como fonte de mais exemplos.
 
+### Recursos de humor vistos no en len_03 (escrito pelo usuário, 2026-12-18)
+
+Valem para qualquer idioma.
+
+**Em inglês, prefira referências universais** (decisão do usuário,
+2026-12-18). O teste: alguém no Egito, jogando em inglês como segunda
+língua, entende? Prefira sucessos globais de cinema, Disney e Pixar,
+música pop mundial, games, contos de fada, ciência e ditados que se
+traduzem bem (Star Wars, Elsa, Michael Jackson, Pinóquio, Harry Potter,
+Forrest Gump). Evite o que é só local: programas de TV e marcas dos EUA ou
+do Reino Unido, esportes como NFL e beisebol, gírias regionais ("fr fr",
+"no cap"), idiomas que não se traduzem e frases do metrô de Londres.
+Alguns exemplos desta seção já passam do limite (`cap`, `gap`, `ask` →
+You rang?). Eles ficam porque o usuário aprovou, mas não sirvam de modelo
+para palavras novas.
+
+**Na definição:**
+- **A palavra fala em 1ª pessoa**, como num enigma: `dog` → Who's a good
+  boy? Me.; `cat` → I have nine lives.;Curiosity kills me.; `sky` → I'm
+  the limit.; `egg` → Came first and I can prove it.; `oil` → I don't mix
+  with water.
+- **Frase famosa sem a palavra, e sem lacuna**: `end` → Justifies the
+  means.; `eye` → Wide shut.; `guy` → Nice ones finish last.; `fun` →
+  Girls just want to have it.; `pay` → Crime doesn't do.
+- **Dois sentidos num "X ou Y"**, um comum e um inesperado: `lot` → A
+  great deal or where you park the car.; `cut` → Slice or what the
+  director yells when it's over.; `key` → I can open a door or fit 88
+  times in a piano.
+- **Referência que o jogador decodifica**, sem citar o título: `bad` →
+  Michael Jackson all in leather in a subway station.; `let` → The Beatles
+  wanted to do it 'be' and Elsa finally did it 'go'.; `mad` → A hatter in
+  Wonderland or a scavenger in the Wasteland.; `set` → I may sit between
+  'ready' and 'go', but never on the director's chair.
+
+**Nas frases:**
+- **Meme ou piada com uma virada para o jogador**: `mom` → Yo ___ is so
+  smart she solved this in one move.; `job` → Don't quit your day ___
+  unless you get hired by Mr. Penguin.
+- **Começo de piada pronta**: `bar` → A skeleton walks into a ___...;
+  `dad` → Hi Hungry, I'm ___.
+- **Espaço para o jogador completar**: `row` → Got two tickets to [your
+  favourite band], front ___!
+
+**No success:**
+- **Retomar a referência da frase**: `die` (frase Die Hard) → Yippee-ki-yay!;
+  `pop` (King of Pop) → HEE-HEE!; `gap` (Mind the gap) → Minded.; `tax`
+  (Tax the rich) → um trecho de letra de música.
+- **Citação puxada pelo objeto**: `map` → I solemnly swear... (Mapa do
+  Maroto); `car` → Ka-chow!; `ask` → You rang?; `far` → Are we there yet?
+- **Completar uma gíria com a palavra**: `mad` → Skills. (mad skills); `cap`
+  → Fr fr. (no cap)
+- **Rubrica de cena** entre `*...*` ou `[...]`: `hit` → \*Pow\*; `red` →
+  \*Blushing\*; `end` → [roll the credits] ...Ops, there are more. Esse
+  último também brinca com a regra de não anunciar o fim do jogo.
+- **Corrigir a si mesmo para incluir todo mundo**: `man` → Manly. Or womanly.
+  Or just very smart.; `sir` → Yes, ma'am! Or sir. Whoever you are.
+- **Transformar o meme em elogio ao jogador**: `dog` → Ey, who's a good
+  player? You are!
+- **Usar o momento do jogo**: `day` → Day one, stage one!; `bus` → Next
+  stop: stage two!
+
 **Evitar:** o formato do Wiktionary (`1. (subst.) ...`), frases de notícia
 ou estatística, sentidos vulgares, definições que só repetem a palavra.
 
@@ -152,6 +213,6 @@ ou estatística, sentidos vulgares, definições que só repetem a palavra.
 ## Arquivos
 
 - `output/top100/word_data_pt_top_100.xlsx`: top 100 por aba, curado pelo usuário (a versão de trabalho).
-- `output/top100/word_data_en_top100.xlsx`: top 100 em inglês (3 a 8 letras), ainda não curado.
+- `output/top100/word_data_en_top_100.xlsx`: top 100 em inglês (3 a 8 letras). O len_03 está pronto (2026-12-18); len_04 a len_08 ainda faltam.
 - `output/word_data_filtered_pt_definitions.xlsx`: lista completa com as definições do Wiktionary.
 - `build_top_sheet.py` / `make top`: gera o top N. **Atenção:** a saída padrão é `output/word_data_pt_final.xlsx`, não a pasta `top100/`.

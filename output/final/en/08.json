@@ -1,0 +1,1102 @@
+[
+    {
+        "id": 1,
+        "value": "business",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "value": "actually",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "value": "research",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "value": "remember",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "value": "probably",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "value": "possible",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "value": "question",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "value": "position",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "value": "military",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "value": "personal",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "value": "security",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "value": "industry",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "value": "interest",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "value": "original",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "value": "director",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "value": "evidence",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "value": "official",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "value": "football",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "value": "property",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "value": "complete",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "value": "economic",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "value": "language",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "value": "decision",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "value": "continue",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "value": "election",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "value": "increase",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "value": "hospital",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "value": "internet",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "value": "practice",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "value": "straight",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "value": "response",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "value": "specific",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "value": "recently",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "value": "tomorrow",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "value": "addition",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "value": "pressure",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "value": "campaign",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "value": "previous",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "value": "consider",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "value": "positive",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "value": "computer",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "value": "favorite",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "value": "movement",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "value": "material",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "value": "contract",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 46,
+        "value": "majority",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "value": "physical",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 48,
+        "value": "approach",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "value": "multiple",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "value": "analysis",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "value": "marriage",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "value": "directly",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "value": "activity",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "value": "division",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "value": "location",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "value": "distance",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "value": "exchange",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "value": "northern",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "value": "powerful",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 60,
+        "value": "solution",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "value": "critical",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "value": "separate",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 63,
+        "value": "chairman",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "value": "strength",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "value": "negative",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 66,
+        "value": "function",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "value": "progress",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "value": "possibly",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 69,
+        "value": "software",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "value": "birthday",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "value": "cultural",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "value": "slightly",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "value": "surprise",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "value": "violence",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "value": "magazine",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "value": "religion",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "value": "strategy",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "value": "audience",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "value": "medicine",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "value": "mountain",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "value": "presence",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "value": "reaction",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "value": "entirely",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 84,
+        "value": "festival",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "value": "regional",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 86,
+        "value": "transfer",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "value": "accident",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "value": "capacity",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "value": "governor",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 90,
+        "value": "purchase",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "value": "terrible",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 92,
+        "value": "attorney",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "value": "behavior",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "value": "domestic",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 95,
+        "value": "honestly",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "value": "suddenly",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "value": "download",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 98,
+        "value": "exercise",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 99,
+        "value": "platform",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 100,
+        "value": "schedule",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    }
+]

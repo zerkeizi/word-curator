@@ -1,0 +1,1985 @@
+[
+    {
+        "id": 1,
+        "value": "new",
+        "metadata": [
+            {
+                "definitions": [
+                    "Fresh out of the box.",
+                    "Never been used, like a gym membership in February."
+                ],
+                "sentences": [
+                    "Out with the old, in with the ___.",
+                    "Happy ___ Year!"
+                ],
+                "success": [
+                    "Brand new game, brand new start!",
+                    "Fresh!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "value": "way",
+        "metadata": [
+            {
+                "definitions": [
+                    "How you get there.",
+                    "Where there's a will, there's one of these."
+                ],
+                "sentences": [
+                    "I did it my ___.",
+                    "This is the ___."
+                ],
+                "success": [
+                    "On your way!",
+                    "Right this direction, champ."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "value": "day",
+        "metadata": [
+            {
+                "definitions": [
+                    "One full spin of the Earth.",
+                    "The Romans told you to seize it."
+                ],
+                "sentences": [
+                    "An apple a ___ keeps the doctor away.",
+                    "Go ahead, make my ___."
+                ],
+                "success": [
+                    "Day one, stage one!",
+                    "Good morning, sunshine!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "value": "man",
+        "metadata": [
+            {
+                "definitions": [
+                    "Adult male human.",
+                    "Dog's best friend, allegedly."
+                ],
+                "sentences": [
+                    "That's one small step for ___, one giant leap for mankind.",
+                    "Iron ___."
+                ],
+                "success": [
+                    "You da man!",
+                    "Manly. Or womanly. Or just very smart."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "value": "use",
+        "metadata": [
+            {
+                "definitions": [
+                    "Put something to work.",
+                    "What you'll do with every number on this board."
+                ],
+                "sentences": [
+                    "___ the Force, Luke.",
+                    "Don't ___ that tone with me."
+                ],
+                "success": [
+                    "Put to good use!",
+                    "Useful skills right there!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "value": "old",
+        "metadata": [
+            {
+                "definitions": [
+                    "Been around the block a few times.",
+                    "You can't teach this kind of dog new tricks."
+                ],
+                "sentences": [
+                    "You can't teach an ___ dog new tricks.",
+                    "___ habits die hard."
+                ],
+                "success": [
+                    "Good old you!",
+                    "Classic move."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "value": "end",
+        "metadata": [
+            {
+                "definitions": [
+                    "Where things stop.",
+                    "Justifies the means, apparently."
+                ],
+                "sentences": [
+                    "The ___ justifies the means.",
+                    "All good things must come to an ___."
+                ],
+                "success": [
+                    "The end? Nah, this is just the beginning.",
+                    "Roll the credits? Not yet!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "value": "big",
+        "metadata": [
+            {
+                "definitions": [
+                    "Large.",
+                    "What Tom Hanks became overnight in 1988."
+                ],
+                "sentences": [
+                    "Go ___ or go home.",
+                    "What ___ eyes you have, Grandma!"
+                ],
+                "success": [
+                    "Big start!",
+                    "Huge!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "value": "lot",
+        "metadata": [
+            {
+                "definitions": [
+                    "A great deal.",
+                    "Also where you leave the car."
+                ],
+                "sentences": [
+                    "Thanks a ___!",
+                    "I've got a ___ on my plate."
+                ],
+                "success": [
+                    "Thanks a lot for playing!",
+                    "Much appreciated!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "value": "let",
+        "metadata": [
+            {
+                "definitions": [
+                    "Allow.",
+                    "What Elsa did with it."
+                ],
+                "sentences": [
+                    "___ it go, ___ it go!",
+                    "___ it be."
+                ],
+                "success": [
+                    "Let's go!",
+                    "Allowed? Encouraged!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "value": "set",
+        "metadata": [
+            {
+                "definitions": [
+                    "Put in place.",
+                    "Comes between ready and go."
+                ],
+                "sentences": [
+                    "Ready, ___, go!",
+                    "Game, ___ and match."
+                ],
+                "success": [
+                    "Game, set, match!",
+                    "Ready... go!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "value": "bad",
+        "metadata": [
+            {
+                "definitions": [
+                    "Not good.",
+                    "What Michael Jackson claimed to be in 1987."
+                ],
+                "sentences": [
+                    "Breaking ___.",
+                    "I'm the ___ guy... duh."
+                ],
+                "success": [
+                    "Not bad at all!",
+                    "Smooth criminal!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "value": "far",
+        "metadata": [
+            {
+                "definitions": [
+                    "A long way off.",
+                    "Where that galaxy was. Twice."
+                ],
+                "sentences": [
+                    "So ___, so good.",
+                    "See the line where the sky meets the sea? It calls me... and no one knows how ___ it goes."
+                ],
+                "success": [
+                    "So far, so good!",
+                    "Going places!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "value": "job",
+        "metadata": [
+            {
+                "definitions": [
+                    "What pays the bills.",
+                    "Steve's last name, minus the s."
+                ],
+                "sentences": [
+                    "Good ___!",
+                    "Don't quit your day ___."
+                ],
+                "success": [
+                    "Good job!",
+                    "Hired!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "value": "try",
+        "metadata": [
+            {
+                "definitions": [
+                    "Give it a shot.",
+                    "Yoda says there is none."
+                ],
+                "sentences": [
+                    "Do or do not, there is no ___.",
+                    "If at first you don't succeed, ___, ___ again."
+                ],
+                "success": [
+                    "First try!",
+                    "Nailed it!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "value": "run",
+        "metadata": [
+            {
+                "definitions": [
+                    "Move fast on foot.",
+                    "What Forrest did across America."
+                ],
+                "sentences": [
+                    "___, Forrest, ___!",
+                    "You can ___, but you can't hide."
+                ],
+                "success": [
+                    "Off to a running start!",
+                    "Ran right through it!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "value": "law",
+        "metadata": [
+            {
+                "definitions": [
+                    "Rule that applies to everyone.",
+                    "Murphy's is a pessimistic one."
+                ],
+                "sentences": [
+                    "___ and Order.",
+                    "Murphy's ___: anything that can go wrong will go wrong."
+                ],
+                "success": [
+                    "Laid down the law!",
+                    "Objection overruled!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "value": "war",
+        "metadata": [
+            {
+                "definitions": [
+                    "Armed conflict.",
+                    "The stars have one in a galaxy far, far away."
+                ],
+                "sentences": [
+                    "Star ___s.",
+                    "Make love, not ___."
+                ],
+                "success": [
+                    "First battle won!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "value": "car",
+        "metadata": [
+            {
+                "definitions": [
+                    "Four wheels and a steering wheel.",
+                    "Lightning McQueen is one. Ka-chow!"
+                ],
+                "sentences": [
+                    "You got a fast ___, I want a ticket to anywhere.",
+                    "Get in the ___, loser, we're going shopping."
+                ],
+                "success": [
+                    "Vroom vroom!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "value": "ago",
+        "metadata": [
+            {
+                "definitions": [
+                    "Back then.",
+                    "Comes right after 'a long time'."
+                ],
+                "sentences": [
+                    "A long time ___ in a galaxy far, far away...",
+                    "Once upon a time, a long time ___."
+                ],
+                "success": [
+                    "Not long ago, you hadn't solved this yet.",
+                    "Ancient history!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "value": "guy",
+        "metadata": [
+            {
+                "definitions": [
+                    "A dude.",
+                    "Can be nice, bad, or Family."
+                ],
+                "sentences": [
+                    "Nice ___s finish last.",
+                    "Family ___."
+                ],
+                "success": [
+                    "That's the guy!",
+                    "Dude!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "value": "pay",
+        "metadata": [
+            {
+                "definitions": [
+                    "Hand over the money.",
+                    "What crime doesn't do."
+                ],
+                "sentences": [
+                    "Crime doesn't ___.",
+                    "___ it forward."
+                ],
+                "success": [
+                    "Hard work pays off!",
+                    "Payday!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "value": "win",
+        "metadata": [
+            {
+                "definitions": [
+                    "Come out on top.",
+                    "What you're about to do in this collection."
+                ],
+                "sentences": [
+                    "You ___ some, you lose some.",
+                    "It's a ___-___ situation."
+                ],
+                "success": [
+                    "Winner, winner, chicken dinner!",
+                    "Victory!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "value": "air",
+        "metadata": [
+            {
+                "definitions": [
+                    "What you breathe.",
+                    "Michael Jordan's favorite place to be."
+                ],
+                "sentences": [
+                    "Hot ___ balloon.",
+                    "There's something in the ___ tonight."
+                ],
+                "success": [
+                    "Breath of fresh air!",
+                    "Breathe in, breathe out."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "value": "bit",
+        "metadata": [
+            {
+                "definitions": [
+                    "A small piece.",
+                    "Eight of them make a byte."
+                ],
+                "sentences": [
+                    "Just a ___ more.",
+                    "I'm a little ___ nervous."
+                ],
+                "success": [
+                    "Bit by bit!",
+                    "Byte-sized victory!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "value": "hit",
+        "metadata": [
+            {
+                "definitions": [
+                    "Strike.",
+                    "What every song wants to become."
+                ],
+                "sentences": [
+                    "___ me baby one more time.",
+                    "___ the road, Jack."
+                ],
+                "success": [
+                    "Direct hit!",
+                    "Boom!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "value": "ask",
+        "metadata": [
+            {
+                "definitions": [
+                    "Request an answer.",
+                    "Don't, and don't tell."
+                ],
+                "sentences": [
+                    "Don't ___, don't tell.",
+                    "___ not what your country can do for you."
+                ],
+                "success": [
+                    "You didn't even have to ask!",
+                    "You rang?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "value": "low",
+        "metadata": [
+            {
+                "definitions": [
+                    "Opposite of high.",
+                    "When they go this way, we go high."
+                ],
+                "sentences": [
+                    "When they go ___, we go high.",
+                    "Keep a ___ profile."
+                ],
+                "success": [
+                    "Low effort, high reward!",
+                    "Limbo champion!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "value": "age",
+        "metadata": [
+            {
+                "definitions": [
+                    "Number of birthdays.",
+                    "Just a number, they say."
+                ],
+                "sentences": [
+                    "___ is just a number.",
+                    "Ice ___."
+                ],
+                "success": [
+                    "Wise beyond your years!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "value": "buy",
+        "metadata": [
+            {
+                "definitions": [
+                    "Pay for something.",
+                    "What Black Friday makes you do."
+                ],
+                "sentences": [
+                    "Can't ___ me love.",
+                    "___ one, get one free."
+                ],
+                "success": [
+                    "Sold!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "value": "red",
+        "metadata": [
+            {
+                "definitions": [
+                    "Color of blood and ketchup.",
+                    "Taylor's Version came in this color."
+                ],
+                "sentences": [
+                    "Roses are ___, violets are blue.",
+                    "Little ___ Riding Hood."
+                ],
+                "success": [
+                    "Red-hot start!",
+                    "Seeing red? Must be the blush."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "value": "act",
+        "metadata": [
+            {
+                "definitions": [
+                    "Something done.",
+                    "A play usually comes in three of them."
+                ],
+                "sentences": [
+                    "Get your ___ together.",
+                    "Sister ___."
+                ],
+                "success": [
+                    "What an act!",
+                    "And... scene!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "value": "fun",
+        "metadata": [
+            {
+                "definitions": [
+                    "Good times.",
+                    "Girls just want to have it."
+                ],
+                "sentences": [
+                    "Girls just wanna have ___.",
+                    "Are we having ___ yet?"
+                ],
+                "success": [
+                    "Let the fun begin!",
+                    "Wheee!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "value": "art",
+        "metadata": [
+            {
+                "definitions": [
+                    "Painting, music and everything in between.",
+                    "Found in museums and on the fridge."
+                ],
+                "sentences": [
+                    "___ imitates life.",
+                    "The ___ of War."
+                ],
+                "success": [
+                    "State of the art!",
+                    "Frame this one!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "value": "son",
+        "metadata": [
+            {
+                "definitions": [
+                    "A male child.",
+                    "Luke is Vader's."
+                ],
+                "sentences": [
+                    "Like father, like ___.",
+                    "The prodigal ___ returns."
+                ],
+                "success": [
+                    "Father's pride!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "value": "cut",
+        "metadata": [
+            {
+                "definitions": [
+                    "Slice.",
+                    "What the director yells when it's over."
+                ],
+                "sentences": [
+                    "___! That's a wrap.",
+                    "___ to the chase."
+                ],
+                "success": [
+                    "Clean cut!",
+                    "That's a wrap!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "value": "sex",
+        "metadata": [
+            {
+                "definitions": [
+                    "Male or female, on a form.",
+                    "Four women talked about it a lot in New York City."
+                ],
+                "sentences": [
+                    "___ and the City.",
+                    "___ Education."
+                ],
+                "success": [
+                    "Let's keep it PG!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "value": "boy",
+        "metadata": [
+            {
+                "definitions": [
+                    "Young male.",
+                    "Can be good, bad, or Backstreet."
+                ],
+                "sentences": [
+                    "It's a ___!",
+                    "___ meets girl."
+                ],
+                "success": [
+                    "Atta boy!",
+                    "Good boy! Here's a treat."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "value": "hot",
+        "metadata": [
+            {
+                "definitions": [
+                    "Very warm.",
+                    "Nelly said it was getting this in herre."
+                ],
+                "sentences": [
+                    "Some like it ___.",
+                    "Is it ___ in here or is it just me?"
+                ],
+                "success": [
+                    "Hot start!",
+                    "Ouch, too hot to handle!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "value": "tax",
+        "metadata": [
+            {
+                "definitions": [
+                    "What the government takes.",
+                    "Certain, along with death."
+                ],
+                "sentences": [
+                    "Nothing is certain except death and ___es.",
+                    "___ the rich."
+                ],
+                "success": [
+                    "Tax-free win!",
+                    "Uncle Sam says thanks."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "value": "eat",
+        "metadata": [
+            {
+                "definitions": [
+                    "Put food in.",
+                    "Pray and love come after."
+                ],
+                "sentences": [
+                    "___, Pray, Love.",
+                    "You are what you ___."
+                ],
+                "success": [
+                    "Bon appétit!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "value": "key",
+        "metadata": [
+            {
+                "definitions": [
+                    "Opens doors.",
+                    "A piano has 88 of them."
+                ],
+                "sentences": [
+                    "The ___ to my heart.",
+                    "Under lock and ___."
+                ],
+                "success": [
+                    "Unlocked!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "value": "mom",
+        "metadata": [
+            {
+                "definitions": [
+                    "The one who gave birth to you.",
+                    "Knows where everything is in the house."
+                ],
+                "sentences": [
+                    "___'s spaghetti.",
+                    "Yo ___ is so smart she solved this in one move."
+                ],
+                "success": [
+                    "Mom would be proud!",
+                    "Mother knows best!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "value": "dog",
+        "metadata": [
+            {
+                "definitions": [
+                    "Man's best friend.",
+                    "Who's a good boy? This one."
+                ],
+                "sentences": [
+                    "Who let the ___s out?",
+                    "Every ___ has its day."
+                ],
+                "success": [
+                    "Who's a good player? You are!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "value": "oil",
+        "metadata": [
+            {
+                "definitions": [
+                    "Black gold.",
+                    "What you add to the pan, or to the fire."
+                ],
+                "sentences": [
+                    "Like ___ and water.",
+                    "Burning the midnight ___."
+                ],
+                "success": [
+                    "Well-oiled machine!",
+                    "Smooth!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 46,
+        "value": "add",
+        "metadata": [
+            {
+                "definitions": [
+                    "Put more in.",
+                    "What 2 does to 2 to get 4."
+                ],
+                "sentences": [
+                    "Just ___ water.",
+                    "That doesn't ___ up."
+                ],
+                "success": [
+                    "It all adds up!",
+                    "Plus one!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "value": "bed",
+        "metadata": [
+            {
+                "definitions": [
+                    "Where you sleep.",
+                    "Monsters live under it."
+                ],
+                "sentences": [
+                    "Early to ___, early to rise.",
+                    "Got up on the wrong side of the ___."
+                ],
+                "success": [
+                    "Good morning!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 48,
+        "value": "die",
+        "metadata": [
+            {
+                "definitions": [
+                    "Stop living.",
+                    "Also one of a pair of dice."
+                ],
+                "sentences": [
+                    "The ___ is cast.",
+                    "___ Hard."
+                ],
+                "success": [
+                    "Never say die!",
+                    "Yippee-ki-yay!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "value": "sea",
+        "metadata": [
+            {
+                "definitions": [
+                    "Big salty water.",
+                    "The Little Mermaid wanted out of it."
+                ],
+                "sentences": [
+                    "Under the ___.",
+                    "There are plenty of fish in the ___."
+                ],
+                "success": [
+                    "Smooth sailing!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "value": "sir",
+        "metadata": [
+            {
+                "definitions": [
+                    "Polite way to address a man.",
+                    "Elton John is one, by order of the Queen."
+                ],
+                "sentences": [
+                    "Yes, ___!",
+                    "___, this is a Wendy's."
+                ],
+                "success": [
+                    "Well done, sir!",
+                    "Yes, ma'am! Or sir. Whoever you are."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "value": "lol",
+        "metadata": [
+            {
+                "definitions": [
+                    "Laughing out loud.",
+                    "What you type when you didn't actually laugh."
+                ],
+                "sentences": [
+                    "___, that's so funny.",
+                    "___ jk."
+                ],
+                "success": [
+                    "LOL, too easy!",
+                    "Hahaha!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "value": "eye",
+        "metadata": [
+            {
+                "definitions": [
+                    "What you see with.",
+                    "The tiger has one."
+                ],
+                "sentences": [
+                    "___ of the Tiger.",
+                    "An ___ for an ___."
+                ],
+                "success": [
+                    "Good eye!",
+                    "Eagle-eyed!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "value": "ice",
+        "metadata": [
+            {
+                "definitions": [
+                    "Frozen water.",
+                    "It had an Age, and a squirrel chasing an acorn."
+                ],
+                "sentences": [
+                    "Break the ___.",
+                    "___, ___, baby."
+                ],
+                "success": [
+                    "Ice broken!",
+                    "Cool, cool, cool."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "value": "dad",
+        "metadata": [
+            {
+                "definitions": [
+                    "The father figure.",
+                    "Has a joke for every occasion."
+                ],
+                "sentences": [
+                    "Hi Hungry, I'm ___.",
+                    "Who's your ___?"
+                ],
+                "success": [
+                    "Hi Winner, I'm Dad.",
+                    "I'm proud of you, kiddo."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "value": "fit",
+        "metadata": [
+            {
+                "definitions": [
+                    "In good shape.",
+                    "If the glove doesn't, you must acquit."
+                ],
+                "sentences": [
+                    "If it doesn't ___, you must acquit.",
+                    "Throw a ___."
+                ],
+                "success": [
+                    "Fits like a glove!",
+                    "Gym's paying off!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "value": "pre",
+        "metadata": [
+            {
+                "definitions": [
+                    "Prefix for 'before'.",
+                    "Comes before everything, literally."
+                ],
+                "sentences": [
+                    "___-game warm-up.",
+                    "___-order now!"
+                ],
+                "success": [
+                    "Pre-game done!",
+                    "Before you knew it!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "value": "bar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Place for drinks.",
+                    "Also how high you raise it."
+                ],
+                "sentences": [
+                    "Raise the ___.",
+                    "Three men walk into a ___..."
+                ],
+                "success": [
+                    "Cheers!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "value": "pro",
+        "metadata": [
+            {
+                "definitions": [
+                    "A professional.",
+                    "The opposite of con."
+                ],
+                "sentences": [
+                    "___s and cons.",
+                    "Play like a ___."
+                ],
+                "success": [
+                    "Like a pro!",
+                    "Professional work!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "value": "fan",
+        "metadata": [
+            {
+                "definitions": [
+                    "Big admirer.",
+                    "Spins on the ceiling when it's hot."
+                ],
+                "sentences": [
+                    "I'm your number one ___.",
+                    "Big ___ of your work."
+                ],
+                "success": [
+                    "Your number one fan!",
+                    "Can I get an autograph?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 60,
+        "value": "gay",
+        "metadata": [
+            {
+                "definitions": [
+                    "Attracted to the same sex.",
+                    "In the old Christmas carol, simply cheerful."
+                ],
+                "sentences": [
+                    "Don we now our ___ apparel.",
+                    "___ pride."
+                ],
+                "success": [
+                    "Fa la la la la!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "value": "sit",
+        "metadata": [
+            {
+                "definitions": [
+                    "Take a seat.",
+                    "First trick you teach a dog."
+                ],
+                "sentences": [
+                    "___ down, be humble.",
+                    "___, Ubu, ___. Good dog."
+                ],
+                "success": [
+                    "Sit back and enjoy!",
+                    "Good dog! Now roll over."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "value": "pop",
+        "metadata": [
+            {
+                "definitions": [
+                    "Popular music.",
+                    "Goes the weasel."
+                ],
+                "sentences": [
+                    "___ goes the weasel.",
+                    "King of ___."
+                ],
+                "success": [
+                    "Pop!",
+                    "Bubbly!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 63,
+        "value": "fat",
+        "metadata": [
+            {
+                "definitions": [
+                    "Plump.",
+                    "Chewing it means chatting."
+                ],
+                "sentences": [
+                    "Chew the ___.",
+                    "It ain't over till the ___ lady sings."
+                ],
+                "success": [
+                    "Fat chance? Not for you!",
+                    "Big brain energy!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "value": "lie",
+        "metadata": [
+            {
+                "definitions": [
+                    "Not the truth.",
+                    "What the cake was, in Portal."
+                ],
+                "sentences": [
+                    "The cake is a ___.",
+                    "Don't ___ to me."
+                ],
+                "success": [
+                    "No lie, that was quick!",
+                    "Pinocchio's nose didn't even grow."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "value": "sad",
+        "metadata": [
+            {
+                "definitions": [
+                    "Not happy.",
+                    "Feeling blue."
+                ],
+                "sentences": [
+                    "Don't be ___.",
+                    "___ but true."
+                ],
+                "success": [
+                    "Don't be sad, you got it!",
+                    "Cheer up!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 66,
+        "value": "bus",
+        "metadata": [
+            {
+                "definitions": [
+                    "Big vehicle with many seats.",
+                    "Its wheels go round and round."
+                ],
+                "sentences": [
+                    "The wheels on the ___ go round and round.",
+                    "The Magic School ___."
+                ],
+                "success": [
+                    "Next stop: stage two!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "value": "tom",
+        "metadata": [
+            {
+                "definitions": [
+                    "Short for Thomas.",
+                    "The cat that never catches Jerry."
+                ],
+                "sentences": [
+                    "___ and Jerry.",
+                    "___ Cruise, ___ Hanks."
+                ],
+                "success": [
+                    "Faster than Tom chasing Jerry!",
+                    "Meow, Jerry!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "value": "bag",
+        "metadata": [
+            {
+                "definitions": [
+                    "Sack.",
+                    "Where the cat gets let out of."
+                ],
+                "sentences": [
+                    "Let the cat out of the ___.",
+                    "It's in the ___."
+                ],
+                "success": [
+                    "In the bag!",
+                    "Packed and ready!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 69,
+        "value": "cat",
+        "metadata": [
+            {
+                "definitions": [
+                    "Feline.",
+                    "Has nine lives."
+                ],
+                "sentences": [
+                    "Curiosity killed the ___.",
+                    "___ got your tongue?"
+                ],
+                "success": [
+                    "Purr-fect!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "value": "map",
+        "metadata": [
+            {
+                "definitions": [
+                    "Drawing of a place.",
+                    "Where X marks the spot."
+                ],
+                "sentences": [
+                    "Put it on the ___.",
+                    "Off the ___."
+                ],
+                "success": [
+                    "Right on the map!",
+                    "X marks the spot!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "value": "net",
+        "metadata": [
+            {
+                "definitions": [
+                    "Mesh to catch things.",
+                    "A good basketball shot touches nothing but it."
+                ],
+                "sentences": [
+                    "Cast a wide ___.",
+                    "Safety ___."
+                ],
+                "success": [
+                    "Nothing but net!",
+                    "Swish!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "value": "aid",
+        "metadata": [
+            {
+                "definitions": [
+                    "Help.",
+                    "The first kind comes in a box."
+                ],
+                "sentences": [
+                    "First ___ kit.",
+                    "Band-___."
+                ],
+                "success": [
+                    "No aid needed!",
+                    "Help wasn't needed!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "value": "fix",
+        "metadata": [
+            {
+                "definitions": [
+                    "Repair.",
+                    "If it ain't broke, don't."
+                ],
+                "sentences": [
+                    "If it ain't broke, don't ___ it.",
+                    "Quick ___."
+                ],
+                "success": [
+                    "Fixed!",
+                    "Broke? Not anymore."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "value": "fly",
+        "metadata": [
+            {
+                "definitions": [
+                    "Move through the air.",
+                    "Also, the insect in the waiter's soup."
+                ],
+                "sentences": [
+                    "I believe I can ___.",
+                    "Waiter, there's a ___ in my soup!"
+                ],
+                "success": [
+                    "Flying start!",
+                    "Up, up and away!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "value": "dry",
+        "metadata": [
+            {
+                "definitions": [
+                    "Not wet.",
+                    "A sense of humor that's hard to get."
+                ],
+                "sentences": [
+                    "High and ___.",
+                    "___ humor."
+                ],
+                "success": [
+                    "Dry run nailed!",
+                    "Not a drop spilled."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "value": "mad",
+        "metadata": [
+            {
+                "definitions": [
+                    "Angry.",
+                    "The Hatter that hosts tea parties."
+                ],
+                "sentences": [
+                    "We're all ___ here.",
+                    "___ Max."
+                ],
+                "success": [
+                    "Mad skills!",
+                    "Hooray for the Hatter!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "value": "arm",
+        "metadata": [
+            {
+                "definitions": [
+                    "From shoulder to hand.",
+                    "Expensive things cost one and a leg."
+                ],
+                "sentences": [
+                    "Costs an ___ and a leg.",
+                    "Twist my ___."
+                ],
+                "success": [
+                    "Armed and ready!",
+                    "Flex!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "value": "tea",
+        "metadata": [
+            {
+                "definitions": [
+                    "Hot drink made of leaves.",
+                    "Spill it to share the gossip."
+                ],
+                "sentences": [
+                    "Spill the ___.",
+                    "Not my cup of ___."
+                ],
+                "success": [
+                    "Time for tea!",
+                    "Pinkies up!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "value": "sky",
+        "metadata": [
+            {
+                "definitions": [
+                    "Up above us.",
+                    "The limit, they say."
+                ],
+                "sentences": [
+                    "Lucy in the ___ with Diamonds.",
+                    "Reach for the ___."
+                ],
+                "success": [
+                    "Sky's the limit!",
+                    "Look up!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "value": "mix",
+        "metadata": [
+            {
+                "definitions": [
+                    "Blend.",
+                    "What a DJ does all night."
+                ],
+                "sentences": [
+                    "___ and match.",
+                    "Trail ___."
+                ],
+                "success": [
+                    "Perfect mix!",
+                    "Shaken, not stirred."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "value": "era",
+        "metadata": [
+            {
+                "definitions": [
+                    "Long period of time.",
+                    "Taylor Swift had a whole tour of them."
+                ],
+                "sentences": [
+                    "End of an ___.",
+                    "The Swift ___ is not over."
+                ],
+                "success": [
+                    "Start of a new era!",
+                    "Historic!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "value": "fox",
+        "metadata": [
+            {
+                "definitions": [
+                    "Clever animal with red fur.",
+                    "What does it say?"
+                ],
+                "sentences": [
+                    "The quick brown ___ jumps over the lazy dog.",
+                    "What does the ___ say?"
+                ],
+                "success": [
+                    "Sly as a fox!",
+                    "Ring-ding-ding-ding-dingeringeding!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "value": "sub",
+        "metadata": [
+            {
+                "definitions": [
+                    "Short for submarine.",
+                    "Also a sandwich and a bench player."
+                ],
+                "sentences": [
+                    "___ in for the injured player.",
+                    "A footlong ___."
+                ],
+                "success": [
+                    "Subbed in!",
+                    "Bench? Not you, you're starting."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 84,
+        "value": "row",
+        "metadata": [
+            {
+                "definitions": [
+                    "A line of things.",
+                    "What you do with oars."
+                ],
+                "sentences": [
+                    "___, ___, ___ your boat.",
+                    "Three in a ___."
+                ],
+                "success": [
+                    "Off to a good row!",
+                    "Paddle on!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "value": "cry",
+        "metadata": [
+            {
+                "definitions": [
+                    "Shed tears.",
+                    "What onions make you do."
+                ],
+                "sentences": [
+                    "Don't ___ for me, Argentina.",
+                    "Boys don't ___."
+                ],
+                "success": [
+                    "Tears of joy!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 86,
+        "value": "ban",
+        "metadata": [
+            {
+                "definitions": [
+                    "Forbid.",
+                    "What happens in the chat when you misbehave."
+                ],
+                "sentences": [
+                    "The ___ hammer.",
+                    "Travel ___."
+                ],
+                "success": [
+                    "No ban here!",
+                    "Allowed!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "value": "joy",
+        "metadata": [
+            {
+                "definitions": [
+                    "Great happiness.",
+                    "The cheerful emotion in Inside Out."
+                ],
+                "sentences": [
+                    "Pure ___.",
+                    "Does it spark ___?"
+                ],
+                "success": [
+                    "Sparks joy!",
+                    "Yay!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "value": "tip",
+        "metadata": [
+            {
+                "definitions": [
+                    "The end point.",
+                    "Extra money for the waiter."
+                ],
+                "sentences": [
+                    "___ of the iceberg.",
+                    "On the ___ of my tongue."
+                ],
+                "success": [
+                    "Pro tip: keep going!",
+                    "Keep the change!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "value": "hat",
+        "metadata": [
+            {
+                "definitions": [
+                    "Goes on your head.",
+                    "Where magicians keep rabbits."
+                ],
+                "sentences": [
+                    "Hold on to your ___.",
+                    "Pull a rabbit out of a ___."
+                ],
+                "success": [
+                    "Hats off!",
+                    "Abracadabra!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 90,
+        "value": "raw",
+        "metadata": [
+            {
+                "definitions": [
+                    "Uncooked.",
+                    "How Gordon Ramsay keeps finding the chicken."
+                ],
+                "sentences": [
+                    "It's ___!",
+                    "___ deal."
+                ],
+                "success": [
+                    "Raw talent!",
+                    "Unfiltered talent!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "value": "aim",
+        "metadata": [
+            {
+                "definitions": [
+                    "Point at a target.",
+                    "Shoot for the moon, ___ for the stars."
+                ],
+                "sentences": [
+                    "___ high.",
+                    "Take ___."
+                ],
+                "success": [
+                    "Bullseye!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 92,
+        "value": "cap",
+        "metadata": [
+            {
+                "definitions": [
+                    "Hat with a visor.",
+                    "Saying 'no ___' means you're telling the truth."
+                ],
+                "sentences": [
+                    "No ___.",
+                    "Thinking ___."
+                ],
+                "success": [
+                    "No cap, that was good!",
+                    "Fr fr."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "value": "fee",
+        "metadata": [
+            {
+                "definitions": [
+                    "Price for a service.",
+                    "The hidden part of every ticket price."
+                ],
+                "sentences": [
+                    "Late ___.",
+                    "Entrance ___."
+                ],
+                "success": [
+                    "No fees charged!",
+                    "Free of charge!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "value": "tie",
+        "metadata": [
+            {
+                "definitions": [
+                    "Goes around the neck with a suit.",
+                    "When nobody wins."
+                ],
+                "sentences": [
+                    "___ the knot.",
+                    "Bow ___."
+                ],
+                "success": [
+                    "No tie here: you won!",
+                    "Untied, undefeated!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 95,
+        "value": "rid",
+        "metadata": [
+            {
+                "definitions": [
+                    "Free of.",
+                    "What you want to get of mosquitoes."
+                ],
+                "sentences": [
+                    "Get ___ of it.",
+                    "Glad to be ___ of you."
+                ],
+                "success": [
+                    "Good riddance, empty board!",
+                    "Bye-bye, bugs!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "value": "gap",
+        "metadata": [
+            {
+                "definitions": [
+                    "Empty space.",
+                    "Mind it on the London Underground."
+                ],
+                "sentences": [
+                    "Mind the ___.",
+                    "Bridge the ___."
+                ],
+                "success": [
+                    "Gap closed!",
+                    "Mind? Minded."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "value": "egg",
+        "metadata": [
+            {
+                "definitions": [
+                    "What chickens lay.",
+                    "Came first, and I can prove it."
+                ],
+                "sentences": [
+                    "Don't put all your ___s in one basket.",
+                    "Easter ___."
+                ],
+                "success": [
+                    "Egg-cellent!",
+                    "Cracked it!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 98,
+        "value": "hip",
+        "metadata": [
+            {
+                "definitions": [
+                    "Where your legs meet your body.",
+                    "Shakira's don't lie."
+                ],
+                "sentences": [
+                    "___s don't lie.",
+                    "___ ___ hooray!"
+                ],
+                "success": [
+                    "Hip hip hooray!",
+                    "Hooray!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 99,
+        "value": "pet",
+        "metadata": [
+            {
+                "definitions": [
+                    "Animal friend at home.",
+                    "Can also be a peeve."
+                ],
+                "sentences": [
+                    "___ peeve.",
+                    "___ Sematary."
+                ],
+                "success": [
+                    "Teacher's pet!",
+                    "Good pupper!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 100,
+        "value": "tag",
+        "metadata": [
+            {
+                "definitions": [
+                    "Label.",
+                    "The game where you're it."
+                ],
+                "sentences": [
+                    "Price ___.",
+                    "Name ___."
+                ],
+                "success": [
+                    "Tag, you're it!",
+                    "You're it!"
+                ]
+            }
+        ]
+    }
+]

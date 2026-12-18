@@ -1,0 +1,1525 @@
+[
+    {
+        "id": 1,
+        "value": "quando",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "___ eu crescer, quero ser astronauta."
+                ],
+                "success": [
+                    "Quando vê."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "value": "depois",
+        "metadata": [
+            {
+                "definitions": [
+                    "Palavra mais usada por procrastinadores."
+                ],
+                "sentences": [],
+                "success": [
+                    "Depois quando? Seja específico."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "value": "sempre",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Amigos para ___."
+                ],
+                "success": [
+                    "Sempre em frente!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "value": "grande",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "O ___ dia chegou!",
+                    "Com ___s poderes vêm ___s responsabilidades."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "value": "cidade",
+        "metadata": [
+            {
+                "definitions": [
+                    "Onde tem prédio, trânsito e buzina."
+                ],
+                "sentences": [
+                    "___ maravilhosa, cheia de encantos mil. 🎵"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "value": "alguém",
+        "metadata": [
+            {
+                "definitions": [
+                    "Uma pessoa qualquer, não sei quem."
+                ],
+                "sentences": [
+                    "Tem ___ aí? 👀"
+                ],
+                "success": [
+                    "Alguém aqui tá on fire!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "value": "contra",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Remando ___ a maré."
+                ],
+                "success": [
+                    "Nada contra!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "value": "mulher",
+        "metadata": [
+            {
+                "definitions": [
+                    "Maravilha, gato, invisível e biônica.",
+                    "Ninguém nasce ___: torna-se ___."
+                ],
+                "sentences": [],
+                "success": [
+                    "Vamo, galera, mulheres!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "value": "quanto",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "___ custa?",
+                    "___ mais, melhor."
+                ],
+                "success": [
+                    "Quanto talento!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "value": "semana",
+        "metadata": [
+            {
+                "definitions": [
+                    "Conjunto de sete dias."
+                ],
+                "sentences": [
+                    "Fim de ___ no parque."
+                ],
+                "success": [
+                    "Te desafio a completar todos os enigmas desta!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "value": "pessoa",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Primeira ___ do singular."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "value": "dentro",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Topo. Topo. Vamo cair pra ___!"
+                ],
+                "success": [
+                    "É dentro!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "value": "música",
+        "metadata": [
+            {
+                "definitions": [
+                    "Sem ela a vida seria um erro. 💭"
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "value": "número",
+        "metadata": [
+            {
+                "definitions": [
+                    "Tem os pares, os ímpares e os da sorte."
+                ],
+                "sentences": [
+                    "O ___ que você ligou não recebe chamadas ou não existe."
+                ],
+                "success": [
+                    "Número um!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "value": "escola",
+        "metadata": [
+            {
+                "definitions": [
+                    "Onde aprendendemos, lanchamos e ~matamos~ assistimos aulas."
+                ],
+                "sentences": [],
+                "success": [
+                    "Nota 10"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "value": "frente",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Bola pra ___!",
+                    "Espero que daqui pra ___ tudo se renove pra nós dois."
+                ],
+                "success": [
+                    "Bola pra frente!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "value": "região",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "A previsão para esta tarde indica leve queda de gravidade em toda a ___ sul"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "value": "partir",
+        "metadata": [
+            {
+                "definitions": [
+                    "Ir embora ou cortar ao meio."
+                ],
+                "sentences": [
+                    "A ___ de amanhã eu começo a dieta."
+                ],
+                "success": [
+                    "Partiu?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "value": "comigo",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Tá ___ tá com Deus."
+                ],
+                "success": [
+                    "Tem também o com migo e o com tigo que é errado, mas eu adoro."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "value": "guerra",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Paz entre nós, ___ aos senhores.",
+                    "Faça amor, não faça ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "value": "deixar",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Vou ___ a vida me levar. 🎵"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "value": "social",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Vou ficar em casa. Esgotei minha bateria ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "value": "aquele",
+        "metadata": [
+            {
+                "definitions": [
+                    "Esse, só que mais longe."
+                ],
+                "sentences": [
+                    "___ abraço!"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "value": "quatro",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Tropecei e fiquei de ___ no chão feito um catiorinho."
+                ],
+                "success": [
+                    "Quatro acertos!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "value": "cabeça",
+        "metadata": [
+            {
+                "definitions": [
+                    "Quando vazia, se torna a oficina do diabo."
+                ],
+                "sentences": [],
+                "success": [
+                    "Boa, cabeção."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "value": "início",
+        "metadata": [
+            {
+                "definitions": [
+                    "O primeiro passo."
+                ],
+                "sentences": [
+                    "Preciso aprender a executar os planos do ___ ao fim."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "value": "passar",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Eu vou deixar ___ essa, mas espero que não se repita, Sr. Pantufas."
+                ],
+                "success": [
+                    "Passou de fase!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "value": "ajudar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Dar uma mão."
+                ],
+                "sentences": [
+                    "Oi, posso ___?"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "value": "chegar",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Acabei de ___ do trabalho, ainda estou com o cérebro cozido."
+                ],
+                "success": [
+                    "Chegou chegando!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "value": "apesar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Mesmo com tudo contra."
+                ],
+                "sentences": [
+                    "___ de você, amanhã há de ser outro dia. 🎵"
+                ],
+                "success": [
+                    "Apesar de tudo, acertou!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "value": "demais",
+        "metadata": [
+            {
+                "definitions": [
+                    "Mais do que precisa."
+                ],
+                "sentences": [
+                    "Tu é ___!",
+                    "Aí já é ___ pra mim."
+                ],
+                "success": [
+                    "Tu é demais!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "value": "nenhum",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "___ a menos.",
+                    "Sem ___ problema."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "value": "pensar",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Vou ___ no teu caso.",
+                    "É melhor tu ___ duas vezes antes de tomar essa decisão."
+                ],
+                "success": [
+                    "Pensou rápido!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "value": "talvez",
+        "metadata": [
+            {
+                "definitions": [
+                    "Pode ser que sim, pode ser que não."
+                ],
+                "sentences": [
+                    "___ sim, ___ não."
+                ],
+                "success": [
+                    "Talvez tu seja um gênio?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "value": "último",
+        "metadata": [
+            {
+                "definitions": [
+                    "Aquele que chegou depois de todos."
+                ],
+                "sentences": [
+                    "O ___ a sair apaga a luz.",
+                    "Os ___s serão os primeiros."
+                ],
+                "success": [
+                    "Será o primeiro!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "value": "senhor",
+        "metadata": [
+            {
+                "definitions": [
+                    "Dos anéis. 👁️"
+                ],
+                "sentences": [],
+                "success": [
+                    "Sim, senhor!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "value": "evento",
+        "metadata": [
+            {
+                "definitions": [
+                    "Geralmente precisa de ingresso pra entrar."
+                ],
+                "sentences": [],
+                "success": [
+                    "Ingressos, por favor. 🎫"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "value": "entrar",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Dá pra ___ sem ingressos?"
+                ],
+                "success": [
+                    "Entrou pra história!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "value": "agosto",
+        "metadata": [
+            {
+                "definitions": [
+                    "O mês que dura muitos dias"
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "value": "língua",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Só toma cuidado pra não dar com a ___ nos dentes."
+                ],
+                "success": [
+                    "Tava na ponta!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "value": "amanhã",
+        "metadata": [
+            {
+                "definitions": [
+                    "O dia depois de hoje."
+                ],
+                "sentences": [
+                    "___ é outro dia."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "value": "inglês",
+        "metadata": [
+            {
+                "definitions": [
+                    "Idioma ou nascido na inglaterra"
+                ],
+                "sentences": [
+                    "Falo ___ fluente: yes, no, ok."
+                ],
+                "success": [
+                    "Very good, my hot dog!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "value": "quarto",
+        "metadata": [
+            {
+                "definitions": [
+                    "Cômodo de dormir ou posição sem medalhas."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "value": "seguir",
+        "metadata": [
+            {
+                "definitions": [
+                    "Ir atrás."
+                ],
+                "sentences": [
+                    "___ em frente.",
+                    "___ aquele carro!"
+                ],
+                "success": [
+                    "Segue o líder!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "value": "imagem",
+        "metadata": [
+            {
+                "definitions": [
+                    "Vale mais que mil palavras."
+                ],
+                "sentences": [
+                    "À ___ e semelhança."
+                ],
+                "success": [
+                    "Fica imaginando."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 46,
+        "value": "futuro",
+        "metadata": [
+            {
+                "definitions": [
+                    "Período do tempo que está sempre à frente."
+                ],
+                "sentences": [
+                    "De volta para o ___. 📺"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "value": "edição",
+        "metadata": [
+            {
+                "definitions": [
+                    "De colecionador ou limitada"
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 48,
+        "value": "manter",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "___ a calma.",
+                    "___ o foco."
+                ],
+                "success": [
+                    "Mantém o ritmo!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "value": "tentar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Dar uma chance."
+                ],
+                "sentences": [
+                    "Não custa nada ___."
+                ],
+                "success": [
+                    "Tentador, não é mesmo?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "value": "artigo",
+        "metadata": [
+            {
+                "definitions": [
+                    "A produto da loja ou o publicação textual."
+                ],
+                "sentences": [],
+                "success": [
+                    "Artigo de lixo!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "value": "sentir",
+        "metadata": [
+            {
+                "definitions": [
+                    "Perceber com o corpo ou com o coração."
+                ],
+                "sentences": [
+                    "Dá pra ___ o cheiro do churrasco daqui.",
+                    "Vou ___ saudade."
+                ],
+                "success": [
+                    "Sentiu o drama?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "value": "perder",
+        "metadata": [
+            {
+                "definitions": [
+                    "Não achar mais."
+                ],
+                "sentences": [
+                    "É melhor ___ os dedos do que os anéis."
+                ],
+                "success": [
+                    "Aqui não!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "value": "página",
+        "metadata": [
+            {
+                "definitions": [
+                    "Em grupo, formamos um livro."
+                ],
+                "sentences": [
+                    "Virar a ___.",
+                    "Estamos na mesma ___?"
+                ],
+                "success": [
+                    "Virou a página!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "value": "defesa",
+        "metadata": [
+            {
+                "definitions": [
+                    "O goleiro e os zagueiros."
+                ],
+                "sentences": [
+                    "Vou ___ saudade. ❤️‍🩹"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "value": "versão",
+        "metadata": [
+            {
+                "definitions": [
+                    "Cada lado da história tem uma."
+                ],
+                "sentences": [
+                    "Estou vivendo a minha melhor ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "value": "contar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Um, dois, três..."
+                ],
+                "sentences": [
+                    "Vou ___ até dez.",
+                    "Pode ___ comigo."
+                ],
+                "success": [
+                    "Pode contar comigo!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "value": "morrer",
+        "metadata": [
+            {
+                "definitions": [
+                    "De rir ou de fome ou também, quem sabe..."
+                ],
+                "sentences": [],
+                "success": [
+                    "Ah! 💀"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "value": "câmera",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Luz, ___ e ação!"
+                ],
+                "success": [
+                    "Gravando!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "value": "ganhar",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Estou sentindo que vou ___ na loteria."
+                ],
+                "success": [
+                    "Ganhou! E não foi sorte!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 60,
+        "value": "rápido",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Pensa ___! *arremessa bola*"
+                ],
+                "success": [
+                    "A vida passa rápido demais. Se você não parar de vez em quando para olhar ao redor, pode acabar perdendo."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "value": "viagem",
+        "metadata": [
+            {
+                "definitions": [
+                    "É legal quando é pra fora, mas as vezes é só na maionese."
+                ],
+                "sentences": [
+                    "A ___ de Chihiro.",
+                    "Rap é compromisso, não é ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "value": "jornal",
+        "metadata": [
+            {
+                "definitions": [
+                    "Conjunto de notícias impressa ou na TV."
+                ],
+                "sentences": [],
+                "success": [
+                    "Boa noite!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 63,
+        "value": "prisão",
+        "metadata": [
+            {
+                "definitions": [
+                    "Atrás das grades."
+                ],
+                "sentences": [
+                    "Vá para a ___ sem passar pelo ponto de partida."
+                ],
+                "success": [
+                    "Lili vai cantar!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "value": "acabar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Chegar no fim."
+                ],
+                "sentences": [
+                    "Isso não vai ___ bem."
+                ],
+                "success": [
+                    "Ainda não acabou!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "value": "branco",
+        "metadata": [
+            {
+                "definitions": [
+                    "A cor do cavalo de Napoleão."
+                ],
+                "sentences": [
+                    "Deu ___ na hora. Esqueci tudo."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 66,
+        "value": "comida",
+        "metadata": [
+            {
+                "definitions": [
+                    "Satisfaz o faminto."
+                ],
+                "sentences": [],
+                "success": [
+                    "Nham, nham."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "value": "sábado",
+        "metadata": [
+            {
+                "definitions": [
+                    "O dia depois da sexta."
+                ],
+                "sentences": [
+                    "___ à noite, tudo pode mudar. 🎵",
+                    "___ é dia de churrasco."
+                ],
+                "success": [
+                    "Sabadou!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "value": "bairro",
+        "metadata": [
+            {
+                "definitions": [
+                    "Divisão de uma cidade."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 69,
+        "value": "chamar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Gritar o nome de alguém."
+                ],
+                "sentences": [
+                    "Pode me ___ de Wordinario."
+                ],
+                "success": [
+                    "Chama!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "value": "código",
+        "metadata": [
+            {
+                "definitions": [
+                    "Senha, cifra ou programa."
+                ],
+                "sentences": [
+                    "O ___ Da Vinci. 📺"
+                ],
+                "success": [
+                    "Decifrado!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "value": "altura",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Um oponente à sua ___ precisa ser forte e grosso."
+                ],
+                "success": [
+                    "À altura do desafio!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "value": "dormir",
+        "metadata": [
+            {
+                "definitions": [
+                    "Fechar os olhos e sonhar."
+                ],
+                "sentences": [
+                    "Ela costuma ___ no meio do filme."
+                ],
+                "success": [
+                    "zZz ZzZ zzZ Zzz"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "value": "cabelo",
+        "metadata": [
+            {
+                "definitions": [
+                    "Fios da cabeça."
+                ],
+                "sentences": [
+                    "É de arrepiar o ___!"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "value": "prêmio",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "E o ___ de maior artesão de bolhas de sabão vai para..."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "value": "estilo",
+        "metadata": [
+            {
+                "definitions": [
+                    "Cada um tem o seu."
+                ],
+                "sentences": [],
+                "success": [
+                    "Com estilo!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "value": "humano",
+        "metadata": [
+            {
+                "definitions": [
+                    "Homo sapiens.",
+                    "Errar é dele."
+                ],
+                "sentences": [],
+                "success": [
+                    "Errar é humano, mas acertar é contigo."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "value": "missão",
+        "metadata": [
+            {
+                "definitions": [
+                    "Tarefa dada ao agente."
+                ],
+                "sentences": [
+                    "___ impossível.",
+                    "___ dada é ___ cumprida."
+                ],
+                "success": [
+                    "Missão cumprida!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "value": "médico",
+        "metadata": [
+            {
+                "definitions": [
+                    "Profissional da saúde geralmente chamado Doutor Ricardo."
+                ],
+                "sentences": [],
+                "success": [
+                    "Diagnóstico: Craque do Wordinario."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "value": "normal",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Depois de toda aquela doidura, estou voltando ao ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "value": "título",
+        "metadata": [
+            {
+                "definitions": [
+                    "Do filme ou do livro, mas também pode ser de nobreza."
+                ],
+                "sentences": [],
+                "success": [
+                    "Tetracampeão"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "value": "esposa",
+        "metadata": [
+            {
+                "definitions": [
+                    "A mulher depois do sim."
+                ],
+                "sentences": [],
+                "success": [
+                    "Aceito!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "value": "medida",
+        "metadata": [
+            {
+                "definitions": [
+                    "Tamanho, peso ou tempo."
+                ],
+                "sentences": [
+                    "Feito sob ___."
+                ],
+                "success": [
+                    "Na medida certa!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "value": "menina",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "___ de Ouro 🥊"
+                ],
+                "success": [
+                    "Miniiina!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 84,
+        "value": "metade",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Centauros são ___ humano e ___ cavalo."
+                ],
+                "success": [
+                    "Você já achou a sua... cara-metade?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "value": "perfil",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Agradecemos sua diposição para participar das 12 etapas do processo, mas você não tem o ___ para a vaga."
+                ],
+                "success": [
+                    "Baixo..."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 86,
+        "value": "querer",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "___ não é poder."
+                ],
+                "success": [
+                    "Querer é poder!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "value": "parque",
+        "metadata": [
+            {
+                "definitions": [
+                    "De diversões ou dos dinossauros"
+                ],
+                "sentences": [],
+                "success": [
+                    "Isso foi um passeio no parque!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "value": "origem",
+        "metadata": [
+            {
+                "definitions": [
+                    "De onde veio tudo."
+                ],
+                "sentences": [
+                    "A ___ do universo.",
+                    "Voltando às ___s."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "value": "beleza",
+        "metadata": [
+            {
+                "definitions": [
+                    "O que tá nos olhos de quem vê."
+                ],
+                "sentences": [],
+                "success": [
+                    "Beleza pura!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 90,
+        "value": "século",
+        "metadata": [
+            {
+                "definitions": [
+                    "Cem anos."
+                ],
+                "sentences": [],
+                "success": [
+                    "Acerto do século!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "value": "cinema",
+        "metadata": [
+            {
+                "definitions": [
+                    "Tela grande e pipoca."
+                ],
+                "sentences": [],
+                "success": [
+                    "Absolute cinema!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 92,
+        "value": "classe",
+        "metadata": [
+            {
+                "definitions": [
+                    "Mago, Guerreiro, Trabalhador ou Burguês."
+                ],
+                "sentences": [],
+                "success": [
+                    "Boa, meu consciente de classe"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "value": "sangue",
+        "metadata": [
+            {
+                "definitions": [
+                    "Disputado por vampiros e mosquitos."
+                ],
+                "sentences": [],
+                "success": [
+                    "Tá no sangue!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "value": "triste",
+        "metadata": [
+            {
+                "definitions": [
+                    "Com o coração apertado e cara de chuva."
+                ],
+                "sentences": [],
+                "success": [
+                    "Triste? Só quem não acertou."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 95,
+        "value": "rainha",
+        "metadata": [
+            {
+                "definitions": [
+                    "Peça mais poderosa do xadrez.",
+                    "Da Inglaterra, dos baixinhos ou da sucata."
+                ],
+                "sentences": [],
+                "success": [
+                    "Salve, majestade! 👑"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "value": "ônibus",
+        "metadata": [
+            {
+                "definitions": [
+                    "Lotado às seis da tarde mesmo com 46 lugares."
+                ],
+                "sentences": [],
+                "success": [
+                    "Próxima parada: vitória!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "value": "pronto",
+        "metadata": [
+            {
+                "definitions": [
+                    "Já está feito, preparado. Vem antes do socorro."
+                ],
+                "sentences": [],
+                "success": [
+                    "Pronto pra próxima?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 98,
+        "value": "prazer",
+        "metadata": [
+            {
+                "definitions": [
+                    "Primeira palavra depois do aperto de mão."
+                ],
+                "sentences": [],
+                "success": [
+                    "O prazer é todo meu!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 99,
+        "value": "jardim",
+        "metadata": [
+            {
+                "definitions": [
+                    "Onde moram as flores, joaninhas e anões e sapos de gesso."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    }
+]

@@ -1,0 +1,1539 @@
+[
+    {
+        "id": 1,
+        "value": "que",
+        "metadata": [
+            {
+                "definitions": [
+                    "Reação de quem não ouviu, ou ouviu e não acreditou."
+                ],
+                "sentences": [
+                    "O ___ ___ é isso?",
+                    "Mas ___ tipo de emprego é esse?"
+                ],
+                "success": [
+                    "Quê?!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "value": "não",
+        "metadata": [
+            {
+                "definitions": [
+                    "Negação."
+                ],
+                "sentences": [
+                    "Eu ___ gosto de chuchu com milho."
+                ],
+                "success": [
+                    "Sim?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "value": "com",
+        "metadata": [
+            {
+                "definitions": [
+                    "Junto de, na companhia de."
+                ],
+                "sentences": [
+                    "Pão ___ manteiga resolve qualquer manhã.",
+                    "Fui ___ fome ao mercado e voltei ___ cinco sacolas."
+                ],
+                "success": [
+                    "Começou com o pé direito!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "value": "mas",
+        "metadata": [
+            {
+                "definitions": [
+                    "Usada para ligar ideias opostas ou contrastantes. Geralmente é vista escrita com um i no meio."
+                ],
+                "sentences": [
+                    "A inteligência o persegue, ___ ele é muito rápido."
+                ],
+                "success": [
+                    "Sem mas nem meio mas: acertou!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "value": "ser",
+        "metadata": [
+            {
+                "definitions": [
+                    "Existir."
+                ],
+                "sentences": [
+                    "___ ou não ___, eis a questão."
+                ],
+                "success": [
+                    "Seje."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "value": "seu",
+        "metadata": [
+            {
+                "definitions": [
+                    "Pronome possessivo da 3ª pessoa"
+                ],
+                "sentences": [
+                    "Já viu aquele filme do Wes Anderson com a participação do ___ Jorge?"
+                ],
+                "success": [
+                    "Me chame apenas de Wordinario."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "value": "ele",
+        "metadata": [
+            {
+                "definitions": [
+                    "Terceira pessoa do singular"
+                ],
+                "sentences": [
+                    "Eu, tu, ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "value": "meu",
+        "metadata": [
+            {
+                "definitions": [
+                    "De posse da primeira pessoa do singular."
+                ],
+                "sentences": [
+                    "O Senhor é ___ pastor."
+                ],
+                "success": [
+                    "E aí, meu!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "value": "dia",
+        "metadata": [
+            {
+                "definitions": [
+                    "Tempo de uma volta da Terra em torno de si mesma."
+                ],
+                "sentences": [
+                    "Bom ___ pra quem já tomou café.",
+                    "Hoje é seu ___ de sorte."
+                ],
+                "success": [
+                    "Um bom dia pra você"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "value": "bem",
+        "metadata": [
+            {
+                "definitions": [
+                    "Valor que pertence a uma pessoa",
+                    "Patrimônio financeiro ou moral",
+                    "Uma pertença, uma posse"
+                ],
+                "sentences": [
+                    "Não te chamo de \"meu ___\" senão o banco toma."
+                ],
+                "success": [
+                    "Começou BEM, hein!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "value": "até",
+        "metadata": [
+            {
+                "definitions": [
+                    "Expressa despedimento a quem está a ir-se embora."
+                ],
+                "sentences": [
+                    "Porque ___ no lixão nasce flor.",
+                    "Tchau, ___ amanhã!"
+                ],
+                "success": [
+                    "Até aí tudo bem."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "value": "ter",
+        "metadata": [
+            {
+                "definitions": [
+                    "Possuir."
+                ],
+                "sentences": [
+                    "A ânsia de ___ e o tédio de possuir."
+                ],
+                "success": [
+                    "Tá aí uma coisa boa de ter: talento."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "value": "sem",
+        "metadata": [
+            {
+                "definitions": [
+                    "Falta ou ausência de algo."
+                ],
+                "sentences": [
+                    "Um dia ___ rir é um dia desperdiçado."
+                ],
+                "success": [
+                    "SEM esforço nenhum, né?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "value": "ver",
+        "metadata": [
+            {
+                "definitions": [
+                    "Captar a imagem de algo através da visão."
+                ],
+                "sentences": [
+                    "___ para crer."
+                ],
+                "success": [
+                    "Viu só? Moleza."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "value": "bom",
+        "metadata": [
+            {
+                "definitions": [
+                    "Superior à outros em qualidade ou inteligência ou beleza ou outra coisa.",
+                    "Qualidade positiva."
+                ],
+                "sentences": [
+                    "Então tu é o ___zão.",
+                    "___, podia ser melhor."
+                ],
+                "success": [
+                    "Bom demais!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "value": "ano",
+        "metadata": [
+            {
+                "definitions": [
+                    "Período da volta da Terra em torno do Sol",
+                    "365 dias, 6 horas, 13 minutos e 53 segundos",
+                    "Conjunto de 12 meses."
+                ],
+                "sentences": [
+                    "Esse ___ passou voando. Todo início de ___ eu prometo as mesmas coisas."
+                ],
+                "success": [
+                    "Já pode riscar essa da lista de metas do ano."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "value": "vez",
+        "metadata": [
+            {
+                "definitions": [
+                    "Momento que pertence a alguém.",
+                    "Dado momento.",
+                    "Certa ocasião."
+                ],
+                "sentences": [
+                    "Era uma ___...",
+                    "Agora é minha ___.",
+                    "De ___ em quando."
+                ],
+                "success": [
+                    "Sua vez!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "value": "tão",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Tem tais e tão bons atributos..."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "value": "nem",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Mas nem tente fazer algo do tipo. | Nem tartarugas são rápidas nem leões são mansos\"."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "value": "nós",
+        "metadata": [
+            {
+                "definitions": [
+                    "Um grupo de pessoas, incluindo a si mesmo."
+                ],
+                "sentences": [],
+                "success": [
+                    "É nóis"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "value": "sim",
+        "metadata": [
+            {
+                "definitions": [
+                    "Afirmação."
+                ],
+                "sentences": [],
+                "success": [
+                    "Sim, sim, SIM!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "value": "dar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Entregar algo a alguém",
+                    "Oferecer."
+                ],
+                "sentences": [
+                    "Vai ___ uma de esperto?",
+                    "Vou ___ um pulo na padaria."
+                ],
+                "success": [
+                    "Deu bom!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "value": "mãe",
+        "metadata": [
+            {
+                "definitions": [
+                    "Mulher que tem ou teve filhos, naturais ou adotivos.",
+                    "Fêmea que gerou prole.",
+                    "Genitora, progenitora."
+                ],
+                "sentences": [
+                    "Aqui parece a casa da ___ Joana.",
+                    "Se você pedir pra minha ___, ela deixa."
+                ],
+                "success": [
+                    "Ela ficaria orgulhosa agora."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "value": "fim",
+        "metadata": [
+            {
+                "definitions": [
+                    "Lugar ou tempo em que algo termina."
+                ],
+                "sentences": [
+                    "O ___ justificam os meios."
+                ],
+                "success": [
+                    "Mas este é só o primeiro."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "value": "pai",
+        "metadata": [
+            {
+                "definitions": [
+                    "Homem que tem filhos."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "value": "mil",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "As ___ e Uma Noites.",
+                    "Uma imagem vale mais do que ___ palavras."
+                ],
+                "success": [
+                    "Começou a mil por hora!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "value": "sul",
+        "metadata": [
+            {
+                "definitions": [
+                    "O lado da bússola que fica de costas pro Norte."
+                ],
+                "sentences": [],
+                "success": [
+                    "Barbaridade."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "value": "lei",
+        "metadata": [
+            {
+                "definitions": [
+                    "Regra que vale para todos..."
+                ],
+                "sentences": [
+                    "___ de Murphy."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "value": "mal",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "A eterna luta entre o bem e o ___."
+                ],
+                "success": [
+                    "Mal começou!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "value": "sob",
+        "metadata": [
+            {
+                "definitions": [
+                    "Abaixo, em baixo."
+                ],
+                "sentences": [
+                    "Adoro trabalhar ___ pressão, igual um feijãozinho."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "value": "tal",
+        "metadata": [
+            {
+                "definitions": [
+                    "Igual, semelhante."
+                ],
+                "sentences": [
+                    "___ qual sua mãe."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "value": "rua",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Número de pessoas em situação de ___ no Brasil cresceu cerca de 88% entre 2020 e 2026"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "value": "mês",
+        "metadata": [
+            {
+                "definitions": [
+                    "Uma gestação humana precisa de nove."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "value": "mão",
+        "metadata": [
+            {
+                "definitions": [
+                    "Membro capaz de manipular objetos."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "value": "paz",
+        "metadata": [
+            {
+                "definitions": [
+                    "Estado de coisas que se caracteriza pela harmonia entre os elementos que nele habitam."
+                ],
+                "sentences": [
+                    "___ entre nós, guerra aos senhores."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "value": "teu",
+        "metadata": [
+            {
+                "definitions": [
+                    "De posse da segunda pessoa do singular"
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "value": "ali",
+        "metadata": [
+            {
+                "definitions": [
+                    "Naquele lugar próximo"
+                ],
+                "sentences": [
+                    "Logo ___.",
+                    "Indo ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "value": "voz",
+        "metadata": [
+            {
+                "definitions": [
+                    "Som produzido pelas cordas vocais."
+                ],
+                "sentences": [
+                    "Receberam ___ de prisão ao passar pelo trevo da cidade.",
+                    "Ela faz a segunda ___ nessa música."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "value": "ler",
+        "metadata": [
+            {
+                "definitions": [
+                    "Interpretar o que está escrito."
+                ],
+                "sentences": [
+                    "Eu sei ___ um pouco de russo, mas falo pouco."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "value": "tua",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Sinto saudade ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "value": "sol",
+        "metadata": [
+            {
+                "definitions": [
+                    "Nossa estrela favorita."
+                ],
+                "sentences": [
+                    "Eu não quero ver o ____ nascer quadrado."
+                ],
+                "success": [
+                    "Estamos só esquentando!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "value": "dez",
+        "metadata": [
+            {
+                "definitions": [
+                    "Primeiro número com dois algarismos.",
+                    "Faria a letra A ir parar na letra K."
+                ],
+                "sentences": [
+                    "Hildegarda tirou ___ na prova de Matemática",
+                    "Há ___ ___ dentro de cem."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "value": "rei",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Pelé é ainda o rei do futebol"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "value": "vir",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Pode ___ quente que eu tô fervendo. (kkkkkkkk)"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "value": "mar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Grande quantidade de água salgada que cobre parte do planeta Terra."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 46,
+        "value": "dor",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "___ de cotovelo é a pior que tem.",
+                    "É normal sentir ___ depois de treinar? 🥲"
+                ],
+                "success": [
+                    "Sem dor, sem ganho."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "value": "cor",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Qual a ___ do cavalo branco de Napoleão?",
+                    "Sei a letra dessa música de ___ e salteado."
+                ],
+                "success": [
+                    "Todas verdes!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 48,
+        "value": "som",
+        "metadata": [
+            {
+                "definitions": [
+                    "Onda longitudinal transmitida pela matéria e que podemos ouvir (geralmente entre 20Hz e 20kHz)."
+                ],
+                "sentences": [
+                    "O ___ tem a velocidade de 340 m/s, em geral, ao ar livre."
+                ],
+                "success": [
+                    "O som dos aplausos."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "value": "céu",
+        "metadata": [
+            {
+                "definitions": [
+                    "Espaço azul acima de nós onde ficam as nuvens e as estrelas",
+                    "Paraíso."
+                ],
+                "sentences": [
+                    "O ___ tá tão nublado que nem sei se é dia."
+                ],
+                "success": [
+                    "É o limite!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "value": "olá",
+        "metadata": [
+            {
+                "definitions": [
+                    "Cumprimento ao encontrar alguém. Saudação."
+                ],
+                "sentences": [],
+                "success": [
+                    "Olá, campeão!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "value": "pré",
+        "metadata": [
+            {
+                "definitions": [
+                    "Prefixo que denota antecipação."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "value": "tom",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Ela possui um ___ agudo de voz que me desagrada.",
+                    "Não estou gostando deste ___, rapazinho!."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "value": "pós",
+        "metadata": [
+            {
+                "definitions": [
+                    "Prefixo do que vem depois.",
+                    "Curso pra quem achou que a faculdade foi pouco."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "value": "lua",
+        "metadata": [
+            {
+                "definitions": [
+                    "Satelite natural que se destaca a noite."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "value": "gol",
+        "metadata": [
+            {
+                "definitions": [
+                    "Pontuação no futebol."
+                ],
+                "sentences": [],
+                "success": [
+                    "Balançou a rede!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "value": "gás",
+        "metadata": [
+            {
+                "definitions": [
+                    "Item essêncial na cozinha",
+                    "Flatulência."
+                ],
+                "sentences": [],
+                "success": [
+                    "Último gás!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "value": "dom",
+        "metadata": [
+            {
+                "definitions": [
+                    "Talento natural.",
+                    "Benefício da natureza."
+                ],
+                "sentences": [
+                    "Ele tem o ___ de dormir em qualquer lugar.",
+                    "É o ___ Corleone, não tem jeito."
+                ],
+                "success": [
+                    "Tens o dom."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "value": "mau",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "O lobo ___ engoliu a vovózinha?"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "value": "pão",
+        "metadata": [
+            {
+                "definitions": [
+                    "Feito de farinha."
+                ],
+                "sentences": [
+                    "A massa desse ____ foi sovada 583 vezes."
+                ],
+                "success": [
+                    "Você ganhou: 2 cacetinhos e 1 bandeclay."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 60,
+        "value": "par",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Não estou encontrando o meu ___ de meias azuis.",
+                    "Eduardo e Mônica formam um belo ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "value": "bar",
+        "metadata": [
+            {
+                "definitions": [
+                    "Estabelecimento onde se vendem bebidas normalmente com um balcão."
+                ],
+                "sentences": [
+                    "É um bebum, praticamente mora no ___"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "value": "tio",
+        "metadata": [
+            {
+                "definitions": [
+                    "Irmão da mãe ou do pai"
+                ],
+                "sentences": [],
+                "success": [
+                    "É pavê ou pacome?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 63,
+        "value": "pop",
+        "metadata": [
+            {
+                "definitions": [
+                    "Cultura popular (originalmente a do eixo anglo-americano, disseminada pelos meios de comunicação de massa)"
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "value": "chá",
+        "metadata": [
+            {
+                "definitions": [
+                    "Bebida feita com folhas em infusão."
+                ],
+                "sentences": [
+                    "Tomei um ___ de cadeira."
+                ],
+                "success": [
+                    "É hora de você olhar para dentro e começar a se fazer as grandes perguntas: quem é você e o que você quer?",
+                    "A vida acontece onde quer que você esteja, querendo ou não."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "value": "van",
+        "metadata": [
+            {
+                "definitions": [
+                    "Veículo médio em forma de caixa para transportar bagagens ou materiais."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 66,
+        "value": "eis",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Ser ou não ser, ___ a questão."
+                ],
+                "success": [
+                    "Eis a vitória!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "value": "mel",
+        "metadata": [
+            {
+                "definitions": [
+                    "Substância doce, espessa e viscosa fabricado pelas lindas abelinhas. 🐝",
+                    "Comida favorita do Ursinho Pooh."
+                ],
+                "sentences": [],
+                "success": [
+                    "Bzzz bzzz!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "value": "cão",
+        "metadata": [
+            {
+                "definitions": [
+                    "Cachorro.",
+                    "Quachorro.",
+                    "Animal quadrupede amigo do homem e da mulher e do não-binário."
+                ],
+                "sentences": [
+                    "Parece o ___ chupando manga."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 69,
+        "value": "lar",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "___ doce ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "value": "sal",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Da pra comer, só precisa de um pouco de ___ e pimenta."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "value": "cem",
+        "metadata": [
+            {
+                "definitions": [
+                    "Dez dezenas ou um século."
+                ],
+                "sentences": [
+                    "___ por cento vida loka!"
+                ],
+                "success": [
+                    "Cem por cento!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "value": "pôr",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "O ___ do sol na beira do Guaíba."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "value": "rir",
+        "metadata": [
+            {
+                "definitions": [
+                    "O melhor remédio."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "value": "avó",
+        "metadata": [
+            {
+                "definitions": [
+                    "Mãe da mãe ou do pai."
+                ],
+                "sentences": [
+                    "Minha ___ acaba de me servir o terceiro prato"
+                ],
+                "success": [
+                    "Que riquinho."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "value": "cia",
+        "metadata": [
+            {
+                "definitions": [
+                    "Abreviação de companhia",
+                    "Agência de espionagem estadunidense."
+                ],
+                "sentences": [
+                    "Fulano e ___ chegaram atrasados de novo.",
+                    "Um espião da ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "value": "aço",
+        "metadata": [
+            {
+                "definitions": [
+                    "Material utilizado na fabricação do Super-Homem."
+                ],
+                "sentences": [
+                    "É preciso ter nervos de ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "value": "ovo",
+        "metadata": [
+            {
+                "definitions": [
+                    "Veio antes da galinha e eu posso provar."
+                ],
+                "sentences": [],
+                "success": [
+                    "Não é porque eu sou bobo que me enganaram na casca do ovo."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "value": "alô",
+        "metadata": [
+            {
+                "definitions": [
+                    "Cumprimento de saudação durante um telefonema."
+                ],
+                "sentences": [
+                    "___ quem está falando?",
+                    "Atendi com um ___ animado e era telemarketing"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "value": "ida",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Comprei só a passagem de ___."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "value": "ira",
+        "metadata": [
+            {
+                "definitions": [
+                    "Um dos sete pecados capitais."
+                ],
+                "sentences": [
+                    "As Vinhas da ___. 📖"
+                ],
+                "success": [
+                    "AAAAAAAAAAAAAAAAAAAA"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "value": "ave",
+        "metadata": [
+            {
+                "definitions": [
+                    "Animal ovíparo, coberto de penas, de bico e sem dentes."
+                ],
+                "sentences": [
+                    "___ Maria, que susto!"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "value": "vós",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Neste caso, o interlocutor pode ser uma única pessoa, a forma ___ funciona então como deferência de respeito."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "value": "ala",
+        "metadata": [
+            {
+                "definitions": [
+                    "Subconjunto em um grupo de indivíduos com ideias semelhantes",
+                    "extensão do corpo principal de um prédio"
+                ],
+                "sentences": [
+                    "A ___ moderada do partido de oposição",
+                    "Abram ___!"
+                ],
+                "success": [
+                    "Abram alas!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 84,
+        "value": "boi",
+        "metadata": [
+            {
+                "definitions": [
+                    "Animal macho adulto castrado das espécies Bos taurus e Bos indicus. Touro depois de castrado."
+                ],
+                "sentences": [
+                    "Eu dou um ___ para não entrar em uma briga, mas dou uma ___ para não sair"
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "value": "mor",
+        "metadata": [
+            {
+                "definitions": [
+                    "Maior, capaz de superar outro em grandeza. Embora eu só consiga lembrar da marca de piscina."
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 86,
+        "value": "ego",
+        "metadata": [
+            {
+                "definitions": [
+                    "Pode ser ruim quando fala alto."
+                ],
+                "sentences": [],
+                "success": [
+                    "Inflando?"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "value": "asa",
+        "metadata": [
+            {
+                "definitions": [
+                    "Membro de um animal que com poderes de vôo.",
+                    "Parte fundamental de um avião."
+                ],
+                "sentences": [
+                    "A galinha bateu suas ___ sem sair do lugar."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "value": "eco",
+        "metadata": [
+            {
+                "definitions": [
+                    "Som que volta depois de gritar dentro de um lugar vazio."
+                ],
+                "sentences": [
+                    "Gritei na caverna e o ___ me respondeu mais alto."
+                ],
+                "success": [
+                    "ACERTOU, acertou, acertou..."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "value": "sus",
+        "metadata": [
+            {
+                "definitions": [
+                    "Sistema Único de Saúde"
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 90,
+        "value": "foz",
+        "metadata": [
+            {
+                "definitions": [
+                    "Lugar onde o rio vai desaguar.",
+                    "Do Iguaçu"
+                ],
+                "sentences": [],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "value": "vôo",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "O avião está prestes a levantar ___."
+                ],
+                "success": [
+                    "Puxa! você vôou magnificamente!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 92,
+        "value": "toa",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "Passei a tarde inteira à ___ no sofá."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "value": "clã",
+        "metadata": [
+            {
+                "definitions": [
+                    "Grupo de famílias com os mesmos antepassados.",
+                    "A gangue no jogo de MMORPG."
+                ],
+                "sentences": [
+                    "Guerra entre ___ agora no World of Warcraft."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "value": "grã",
+        "metadata": [
+            {
+                "definitions": [],
+                "sentences": [
+                    "___-bretanha, ___-fino."
+                ],
+                "success": []
+            }
+        ]
+    },
+    {
+        "id": 95,
+        "value": "uau",
+        "metadata": [
+            {
+                "definitions": [
+                    "Interjeição que exprime espanto ou surpresa."
+                ],
+                "sentences": [],
+                "success": [
+                    "3.2 acima da média."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "value": "uva",
+        "metadata": [
+            {
+                "definitions": [
+                    "Vira vinho."
+                ],
+                "sentences": [],
+                "success": [
+                    "Suquinho de uva."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "value": "noz",
+        "metadata": [
+            {
+                "definitions": [
+                    "Fruto de casca dura que precisa de curso pra abrir."
+                ],
+                "sentences": [],
+                "success": [
+                    "O jardineiro é jesus..."
+                ]
+            }
+        ]
+    },
+    {
+        "id": 98,
+        "value": "xis",
+        "metadata": [
+            {
+                "definitions": [
+                    "Duas letras antes do fim.",
+                    "Uma calota de carro que quis ser um sanduíche."
+                ],
+                "sentences": [
+                    "Um ___ completo, por favor, com tudo que tiver direito.",
+                    "O ___ da questão."
+                ],
+                "success": [
+                    "X de Suxa!"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 99,
+        "value": "baú",
+        "metadata": [
+            {
+                "definitions": [
+                    "Caixa retangular com tampa convexa.",
+                    "Geralmente contém tesouros."
+                ],
+                "sentences": [
+                    "Golpe do ___? eu sou Sugar Baby 💅"
+                ],
+                "success": [
+                    "E o tesouro? Está olhando pra telinha."
+                ]
+            }
+        ]
+    }
+]
