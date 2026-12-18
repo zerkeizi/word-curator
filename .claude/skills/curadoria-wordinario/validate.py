@@ -53,9 +53,8 @@ def check_row(row, cols):
         for frase in items(s.replace(" | ", ";")):
             if BLANK not in frase:
                 problems.append(f"frase sem ___: {frase[:50]!r}")
-            # "___s"/"___es" é plural, permitido (o jogo não tem plurais)
-            elif re.search(r"___(?!e?s\b)[a-zà-ú]|[a-zà-ú]___", frase, re.IGNORECASE):
-                problems.append(f"lacuna colada em letras: {frase[:50]!r}")
+            # Lacuna colada em letras é permitida: plural ("___s") ou palavra
+            # dentro de outra maior ("___sville"), decisão do usuário 2026-12-18.
 
     if "success" in cols and not blank(row["success"]) and BLANK in str(row["success"]):
         problems.append("success com lacuna")

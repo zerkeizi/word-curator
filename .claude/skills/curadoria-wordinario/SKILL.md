@@ -187,6 +187,10 @@ ou estatística, sentidos vulgares, definições que só repetem a palavra.
 - Conjugação verbal: outra regra do jogo é que os verbos estarão sempre 
   no infinitivo. Mas para frases de success, o verbo pode estar conjugado.
 - Cada frase em `sentences` tem pelo menos uma `___`.
+- **A lacuna pode ficar colada em letras** quando a palavra faz parte de
+  outra maior: `town` → Powerpuff Girls, ___sville is under attack!;
+  `sun` → Walking on ___shine. É proposital (decisão do usuário,
+  2026-12-18), então não corrija.
 - Separador entre itens: `;`. Nunca use ` | `, que é o formato antigo do script.
 - Palavras que são só gramaticais (que, mas, nem, pro): use o lado
   expressivo da palavra ("Quê?!", "Nem vem que não tem"), nunca a
