@@ -90,6 +90,10 @@ Prefira um item forte a três medianos.
 
 - `sol` (3 letras, sempre abre a coleção): Estamos só esquentando!
 
+**"success" é só o nome interno da coluna.** O jogador não conhece esse
+nome, então não faça piada com ele (decisão do usuário, 2026-12-21: "What
+this message is celebrating." saiu de `success`).
+
 **O success não precisa conter a palavra exata** (decisão do usuário,
 2026-12-15). Repetir a palavra ("Good job!" para `job`) é a saída mais
 fácil, não a regra. Ela pode aparecer de outras formas:
