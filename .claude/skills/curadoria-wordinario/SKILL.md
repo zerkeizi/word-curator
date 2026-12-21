@@ -120,7 +120,7 @@ Valem para qualquer idioma.
 língua, entende? Prefira sucessos globais de cinema, Disney e Pixar,
 música pop mundial, games, contos de fada, ciência e ditados que se
 traduzem bem (Star Wars, Elsa, Michael Jackson, Pinóquio, Harry Potter,
-Forrest Gump). Evite o que é só local: programas de TV e marcas dos EUA ou
+Forrest Gump). Evite o que é só local: programas de TV dos EUA ou
 do Reino Unido, esportes como NFL e beisebol, gírias regionais ("fr fr",
 "no cap"), idiomas que não se traduzem e frases do metrô de Londres.
 Alguns exemplos desta seção já passam do limite (`cap`, `gap`, `ask` →
@@ -175,6 +175,18 @@ para palavras novas.
 **Evitar:** o formato do Wiktionary (`1. (subst.) ...`), frases de notícia
 ou estatística, sentidos vulgares, definições que só repetem a palavra.
 
+**Sem repetir referências entre palavras** (decisão do usuário,
+2026-12-19). A mesma música, citação ou ditado não deve aparecer em duas
+palavras, nem em abas diferentes. Antes de escrever, procure nas abas prontas.
+
+**Evite referências cristãs** (decisão do usuário, 2026-12-20): versículos,
+orações, parábolas. "Give us this day our ___ bread" saiu de `daily`.
+
+**Sem referências a marcas**, em qualquer idioma (decisão do usuário,
+2026-12-18). Isso inclui slogans e nomes de produto: "Think different."
+saiu de `think` por ser da Apple. Filmes, músicas, livros e personagens
+continuam valendo.
+
 ## Regras de formato
 
 - A lacuna é sempre exatamente `___` (3 underlines).
@@ -186,6 +198,11 @@ ou estatística, sentidos vulgares, definições que só repetem a palavra.
   porque ela pede o plural. (Decisão do usuário, 2026-12-12.)
 - Conjugação verbal: outra regra do jogo é que os verbos estarão sempre 
   no infinitivo. Mas para frases de success, o verbo pode estar conjugado.
+- **Em inglês, só formas base como resposta** (decisão do usuário,
+  2026-12-20): sem plurais, sem verbos conjugados, sem comparativos ou
+  superlativos (`low` sim, `lower` não) e sem advérbios em -ly (`simple`
+  sim, `simply` não). Exceções aprovadas: `people` e `later`. O final
+  sozinho não decide: `water`, `player`, `family` e `early` são formas base.
 - Cada frase em `sentences` tem pelo menos uma `___`.
 - **A lacuna pode ficar colada em letras** quando a palavra faz parte de
   outra maior: `town` → Powerpuff Girls, ___sville is under attack!;
